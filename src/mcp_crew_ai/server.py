@@ -257,7 +257,7 @@ def initialize():
     logger.info("Starting Crew AI Server")
     
     # Create FastMCP server
-    server = FastMCP("Crew AI Server", version=os.environ.get("MCP_CREW_VERSION", "0.1.0"))
+    server = FastMCP("Crew AI Server")
     
     # Get configuration from environment variables
     agents_yaml_path = os.environ.get("MCP_CREW_AGENTS_FILE", "")

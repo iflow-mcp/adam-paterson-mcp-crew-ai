@@ -1,0 +1,7 @@
+{
+  "MCP_CREW_AGENTS_FILE": "/app/auto-mcp-upload/data/9785/examples/agents.yml",
+  "MCP_CREW_TASKS_FILE": "/app/auto-mcp-upload/data/9785/examples/tasks.yml",
+  "MCP_CREW_TOPIC": "Artificial Intelligence",
+  "MCP_CREW_PROCESS": "sequential",
+  "MCP_CREW_VERBOSE": "0"
+}

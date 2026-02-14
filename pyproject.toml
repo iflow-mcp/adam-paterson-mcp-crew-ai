@@ -1,5 +1,5 @@
 [project]
-name = "mcp-crew-ai"
+name = "iflow-mcp_adam-paterson-mcp-crew-ai"
 version = "0.1.0"
 description = "MCP Crew AI Server - Run CrewAI agents through Model Context Protocol"
 readme = "README.md"
